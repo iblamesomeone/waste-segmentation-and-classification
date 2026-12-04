@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MacOS
+.DS_Store
+
+# Dataset - don't commit raw images if large, but we need small local dataset
+# data/raw/*
+# data/processed/*
+# models/*.pkl
+# models/*.json
+# models/*.csv
+
+# Keep dataset, processed outputs, report figures, and small model tracked for full reproducibility
+!data/raw/**
+!data/processed/**
+!models/waste_model.pkl
+data/editorial_studio.db
+data/temp/
