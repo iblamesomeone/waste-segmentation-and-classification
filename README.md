@@ -59,3 +59,4 @@ waste-segmentation-and-classification/
     ├── DIP Lab/                             # Practicals 01-10
     └── ML Lab/                              # Experiments 1-11 + face_detection.py
 ```
+# waste-segmentation-and-classification
